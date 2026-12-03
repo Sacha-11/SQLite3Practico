@@ -20,7 +20,7 @@ while opcion != "4":
     print("2. Ver todos los intentos")
     print("3. Ver el total de intentos")
     print("4. Salir")
-    opcion = input("Elegi una opcion (1-4): ")
+    opcion = input("Elegi una opcion: ")
 
     if opcion == "1":
         nombre = input("Ingrese el nombre de jugador: ")
